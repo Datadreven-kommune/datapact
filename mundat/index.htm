@@ -1,0 +1,358 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>System Information Model</title>
+<link href="css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+const guid_look = new Map([['0932E23E-7F08-4805-BF84-3031086E52E1', 'EA1.htm'],
+['F75ED884-6821-4248-BAEA-16B5DD72C66D', 'EA3.htm'],
+['071BAA86-208E-4D02-9F14-EF7297C7F5D4', 'EA4.htm'],
+['39081272-1F53-4DED-9016-76A622E93897', 'EA5.htm'],
+['2A84AC0B-A07D-4BE0-967C-15A0594237C8', 'EA6.htm'],
+['724DC634-9494-40C7-9CCA-5E9E5A84897D', 'EA7.htm'],
+['348BAC89-CEB3-4A1D-8E0F-0E36776ECEC8', 'EA8.htm'],
+['4644ADCE-2A6F-4DE0-971B-227038784E12', 'EA9.htm'],
+['4BEDD4EB-57C0-47CB-8852-A2D9A5426EC8', 'EA10.htm'],
+['CBDC95F5-BE79-42FE-B09E-C77E83B0EDB9', 'EA11.htm'],
+['3FB9E83B-79B2-48B3-A5EE-2F39FEDCA59E', 'EA12.htm'],
+['FC621296-32C9-4D81-AEFB-C077D43CDF5D', 'EA13.htm'],
+['FEBF1B95-2139-412D-9430-DD2E4CC65BFE', 'EA14.htm'],
+['1EABCBDD-3F5D-405A-9092-78E17BBD945F', 'EA15.htm'],
+['4DD7FB4B-B365-4301-A21A-953B81E1E111', 'EA16.htm'],
+['55CABA02-812A-4747-90AA-99B35377EC7A', 'EA17.htm'],
+['78426430-2166-4248-AE64-84800EA89EA6', 'EA1/EA18.htm'],
+['FC621296-32C9-4D81-AEFB-C077D43CDF5D', 'EA1/EA20.htm'],
+['20023D9A-1ECE-4DB9-982D-2B34BE6ACDB3', 'EA1/EA21.htm'],
+['B47CB96B-8FFD-4215-8EB6-DEB236DD9E1B', 'EA1/EA22.htm'],
+['1A0DC31F-7DCE-4BE6-86B9-35D367F6B29C', 'EA1/EA23.htm'],
+['62A12377-7CF0-469E-B459-83D1A379DD2A', 'EA1/EA24.htm'],
+['95023207-6FBF-4FC2-A994-7FA3F0CDB62A', 'EA1/EA25.htm'],
+['80C7FAC0-8450-4101-8BA4-57C10D744B68', 'EA1/EA26.htm'],
+['D5101578-955E-4AB6-B528-D706D9A7F1C7', 'EA1/EA27.htm'],
+['03A776C4-4E8B-48AC-97DF-1480EF221EBE', 'EA1/EA28.htm'],
+['9B5E8282-41D2-4DBE-9038-434F4340D0AC', 'EA1/EA29.htm'],
+['45B141DC-D275-47EE-A8F5-1E4FB3E92768', 'EA1/EA30.htm'],
+['E340DF63-5700-461F-85E3-CA94443A6803', 'EA1/EA31.htm'],
+['FE1303DE-7925-48D6-AFEE-26A12228F410', 'EA1/EA32.htm'],
+['FEBF1B95-2139-412D-9430-DD2E4CC65BFE', 'EA2/EA33.htm'],
+['533B7293-278A-426D-93CE-C7891EBF8D45', 'EA2/EA34.htm'],
+['7A765350-B4F8-4A8F-AF1A-9B5EDD4807C7', 'EA2/EA35.htm'],
+['1EBE636A-859D-44C2-B69F-22BA3EF9353D', 'EA2/EA36.htm'],
+['79FE642C-D351-4D02-A376-4EC8377B6C63', 'EA2/EA37.htm'],
+['7386EB69-2B78-443C-BB9D-F30F4A748832', 'EA2/EA38.htm'],
+['52214C6E-87EF-461B-A992-2B3A9E5AE2B7', 'EA2/EA1/EA39.htm'],
+['533B7293-278A-426D-93CE-C7891EBF8D45', 'EA2/EA1/EA41.htm'],
+['68528CB4-DB34-4745-83ED-04EC47603991', 'EA2/EA1/EA42.htm'],
+['CFDFAF49-F32B-43D1-AD57-E455A21B2218', 'EA2/EA2/EA43.htm'],
+['7A765350-B4F8-4A8F-AF1A-9B5EDD4807C7', 'EA2/EA2/EA45.htm'],
+['B9D88112-759D-4F2D-9A38-C424E86E498F', 'EA2/EA2/EA46.htm'],
+['2813136D-EED1-4861-986B-9B01A08842B2', 'EA2/EA2/EA47.htm'],
+['0D629DDC-8132-49F1-90C0-0D8AB737FABD', 'EA2/EA3/EA48.htm'],
+['1EBE636A-859D-44C2-B69F-22BA3EF9353D', 'EA2/EA3/EA50.htm'],
+['79982ED3-1849-4DE3-994D-34A73E78A733', 'EA2/EA3/EA51.htm'],
+['A92AA7C2-F4DF-47AE-B17B-87ECA6E5CC4C', 'EA2/EA3/EA52.htm'],
+['4303DB92-5ACF-45A0-A06A-D520F3E6B446', 'EA2/EA4/EA53.htm'],
+['79FE642C-D351-4D02-A376-4EC8377B6C63', 'EA2/EA4/EA55.htm'],
+['A808E452-42FD-4194-AF8F-082A166B6C38', 'EA2/EA4/EA56.htm'],
+['0D72B76F-3C22-4C7A-BF86-F3418D29166A', 'EA2/EA4/EA57.htm'],
+['69367D68-3AC2-401A-9414-F3523D0D5E67', 'EA2/EA4/EA58.htm'],
+['7315AA49-236D-4FB9-A688-768DC49D5712', 'EA2/EA4/EA59.htm'],
+['AB2ADEDA-541C-4FD4-A025-DE0E6B39DA33', 'EA2/EA4/EA60.htm'],
+['9A0D74FD-53FA-49C2-860D-57CBC6D701AA', 'EA2/EA5/EA61.htm'],
+['7386EB69-2B78-443C-BB9D-F30F4A748832', 'EA2/EA5/EA63.htm'],
+['DC8B0291-7ADD-4443-9BA2-C7FBCBE3E955', 'EA2/EA5/EA64.htm'],
+['C37CC67A-0A4E-4AED-AAEF-7453992B092E', 'EA2/EA5/EA65.htm'],
+['FFF7AD7F-405B-493F-A1F4-79456AAE45F3', 'EA2/EA5/EA66.htm'],
+['1EABCBDD-3F5D-405A-9092-78E17BBD945F', 'EA3/EA67.htm'],
+['C988E9E2-01EA-47A4-9064-EB025C185EE9', 'EA3/EA68.htm'],
+['75527F6F-15B1-405D-88AB-74E0C9A2B2D3', 'EA3/EA69.htm'],
+['1E7E019F-DE08-4757-840B-69189F69AA7F', 'EA3/EA70.htm'],
+['F6D3697E-E894-4B7D-BC08-A962EAB180D3', 'EA3/EA71.htm'],
+['BF071FD8-2241-4C83-BA34-01ED710CEB61', 'EA3/EA72.htm'],
+['A35C2015-3F67-4BE5-8C30-127A370B4BEA', 'EA3/EA1/EA73.htm'],
+['C988E9E2-01EA-47A4-9064-EB025C185EE9', 'EA3/EA1/EA75.htm'],
+['C067F01D-1AC1-4FC2-93A8-A1296EA14D0E', 'EA3/EA1/EA76.htm'],
+['CA6E590B-611E-4A6A-8880-15386937FBBA', 'EA3/EA1/EA77.htm'],
+['AC9CA3E2-1C4A-4DDF-9B12-674DC0A4839C', 'EA3/EA2/EA78.htm'],
+['75527F6F-15B1-405D-88AB-74E0C9A2B2D3', 'EA3/EA2/EA80.htm'],
+['FDCB9168-0801-4DFA-8831-1E35309E2EF8', 'EA3/EA2/EA81.htm'],
+['CC634A8E-F3A0-43D4-A878-5E1F61B411F7', 'EA3/EA2/EA82.htm'],
+['EBFCCD63-19EC-4D03-AD87-9B04A7D2FB32', 'EA3/EA2/EA83.htm'],
+['5594854D-0016-482A-8800-30003A6A912E', 'EA3/EA3/EA84.htm'],
+['1E7E019F-DE08-4757-840B-69189F69AA7F', 'EA3/EA3/EA86.htm'],
+['5F89CAEB-6D52-4576-BFA6-CFC3D424DBEC', 'EA3/EA3/EA87.htm'],
+['B9FD7C4E-8A94-4FDD-B55E-7A6CE6EA67A2', 'EA3/EA3/EA88.htm'],
+['E5625DC5-9BAD-42FC-A1AC-CD93186AA9F7', 'EA3/EA3/EA89.htm'],
+['8B9E3DB2-6ABC-4BCE-A9AA-93F0AF2CC8C8', 'EA3/EA4/EA90.htm'],
+['F6D3697E-E894-4B7D-BC08-A962EAB180D3', 'EA3/EA4/EA92.htm'],
+['30DA2926-EFC0-48BD-A11F-4D47FFA59999', 'EA3/EA4/EA93.htm'],
+['65084DA2-E381-4561-AC42-DB7422975193', 'EA3/EA4/EA94.htm'],
+['A0692453-E6D5-45A9-89E2-7C5AA7042577', 'EA3/EA4/EA95.htm'],
+['C4D55578-EE19-4921-B8A3-DEFA2E4115FF', 'EA3/EA4/EA96.htm'],
+['34D3318C-057D-4324-B57B-8C92B65FB924', 'EA3/EA4/EA97.htm'],
+['61009B91-9968-41EA-A6C5-C9F543A0B527', 'EA3/EA4/EA98.htm'],
+['F0AC7AAA-FC4F-4F73-B68A-B32ABD9C490A', 'EA3/EA5/EA99.htm'],
+['BF071FD8-2241-4C83-BA34-01ED710CEB61', 'EA3/EA5/EA101.htm'],
+['45B0EB55-FE40-4993-8951-72200EBEB9DC', 'EA3/EA5/EA102.htm'],
+['B2209A44-EF20-4A85-9098-8B56F3813643', 'EA3/EA5/EA103.htm'],
+['1129C9BF-B132-46E9-AB0B-06575A33E93F', 'EA3/EA5/EA104.htm'],
+['BDAE473A-F90D-47D8-B52B-A664E3541FB5', 'EA3/EA5/EA105.htm'],
+['4DD7FB4B-B365-4301-A21A-953B81E1E111', 'EA4/EA106.htm'],
+['04B50E30-77EB-4CB5-AFDB-BBBDBE75001A', 'EA4/EA107.htm'],
+['F095B1BB-5FA9-4652-A2CC-0F86C252098A', 'EA4/EA108.htm'],
+['19738220-4FBA-4026-B5A1-E322917BF11B', 'EA4/EA109.htm'],
+['30612475-6C6F-4086-9A96-9B6C76DCC736', 'EA4/EA110.htm'],
+['8E2272BD-C324-4255-B3F1-F9BBDC02321A', 'EA4/EA1/EA111.htm'],
+['06FDC185-B579-48C6-9975-62EA3219961B', 'EA4/EA1/EA113.htm'],
+['0A3BCC0B-8EDE-4808-B33C-7E08CEBA7A91', 'EA4/EA1/EA115.htm'],
+['04B50E30-77EB-4CB5-AFDB-BBBDBE75001A', 'EA4/EA1/EA117.htm'],
+['2D7D7D19-A187-44EA-9E56-E1C48DEB5D9A', 'EA4/EA1/EA118.htm'],
+['910C7482-5278-4BC5-9B2F-D5BE09E6DB22', 'EA4/EA1/EA119.htm'],
+['DC796767-67FB-4755-97D0-CF4F80BC19C6', 'EA4/EA1/EA120.htm'],
+['4FF8234B-7C5C-437B-A5FA-DE05C4B87B23', 'EA4/EA1/EA121.htm'],
+['A1319B97-8E09-4939-9180-770F3A7D969E', 'EA4/EA1/EA122.htm'],
+['60B3B015-3830-4E42-A308-565C189CC735', 'EA4/EA1/EA123.htm'],
+['B7EEFCC7-DB4C-470E-A239-64D8BA798140', 'EA4/EA1/EA124.htm'],
+['AA22C7A2-D821-4061-8A12-E02B88F60643', 'EA4/EA1/EA125.htm'],
+['C912EE61-CE47-4CB2-8578-56130FA11808', 'EA4/EA1/EA126.htm'],
+['C7C31321-8814-4A27-853C-F313BD6460E7', 'EA4/EA1/EA127.htm'],
+['AAA195C8-522C-4E75-98B9-50D47CAF8C4C', 'EA4/EA1/EA128.htm'],
+['1F6BB15F-79AE-4E01-9E6D-4B81C79FFB0A', 'EA4/EA1/EA129.htm'],
+['A210C6A5-B8C1-41DA-8C4B-7B3038163D30', 'EA4/EA1/EA130.htm'],
+['B8CF9DA1-0B8D-47E2-AEF5-381CA616E329', 'EA4/EA1/EA131.htm'],
+['28D01497-7AAE-411D-B55E-A8326EB54C56', 'EA4/EA1/EA132.htm'],
+['F652C431-9980-475F-8231-C3BDE482C60C', 'EA4/EA1/EA133.htm'],
+['D25D2486-FCFC-404C-A010-E78549A8A0A1', 'EA4/EA1/EA134.htm'],
+['C59274A0-9262-4038-9F79-A47E35DF0F86', 'EA4/EA1/EA135.htm'],
+['FF016A04-90D3-4991-B537-4F7C4CD50C8D', 'EA4/EA1/EA136.htm'],
+['093D8CD6-2F86-4ADC-9B0E-CF0CBC09DACF', 'EA4/EA1/EA137.htm'],
+['539735EC-A5B5-4B76-94BA-EAF52C40820B', 'EA4/EA1/EA138.htm'],
+['6F615268-DD61-4142-91BA-424BBA97E391', 'EA4/EA1/EA139.htm'],
+['9AC53211-6E30-4639-8047-CBCD660794E5', 'EA4/EA2/EA140.htm'],
+['AB886F98-0AF7-4A29-90FE-2C7366BE82D9', 'EA4/EA2/EA142.htm'],
+['F095B1BB-5FA9-4652-A2CC-0F86C252098A', 'EA4/EA2/EA144.htm'],
+['18EC6FAF-035A-42DE-AC7B-DFFD22EC045B', 'EA4/EA2/EA145.htm'],
+['0EF934A2-4413-4817-9AFA-09F2AA3883A2', 'EA4/EA2/EA146.htm'],
+['F2AC0944-6C94-4F4F-9D3C-A1EB72A321B9', 'EA4/EA2/EA147.htm'],
+['ADC4F3CF-EA80-475F-8E87-AEC77206B635', 'EA4/EA2/EA148.htm'],
+['58D62EBA-C071-449D-AE3F-AC97A766ECFB', 'EA4/EA2/EA149.htm'],
+['4F6447AD-B757-4991-82CE-F76BF93F9904', 'EA4/EA3/EA150.htm'],
+['74FDE64A-4236-430A-8113-CEAC7C4642A3', 'EA4/EA3/EA152.htm'],
+['3D0AA50F-CB20-4054-B255-2354569CAFB8', 'EA4/EA3/EA154.htm'],
+['19738220-4FBA-4026-B5A1-E322917BF11B', 'EA4/EA3/EA156.htm'],
+['014E0A90-C037-41EC-970E-FEF580AE1456', 'EA4/EA3/EA157.htm'],
+['7A3C222B-2E8E-41E4-937D-9E92A0CCDCB1', 'EA4/EA3/EA158.htm'],
+['1B503D36-3AF0-4422-836A-4D58F387A468', 'EA4/EA3/EA159.htm'],
+['2511521D-3024-4FD9-85B3-7846A54F385D', 'EA4/EA3/EA160.htm'],
+['31121A60-72F2-415F-8155-23A63899B741', 'EA4/EA3/EA161.htm'],
+['62F20B74-E836-4502-8795-FE67BC3E78E4', 'EA4/EA3/EA162.htm'],
+['615D949B-896D-43EB-B66D-966453F577FC', 'EA4/EA3/EA163.htm'],
+['14968379-0EF3-4299-BAEB-D76C99158F68', 'EA4/EA3/EA164.htm'],
+['B2CA69E1-BD32-448E-87EF-336D6B1222FF', 'EA4/EA3/EA165.htm'],
+['F8F4C4D8-0C83-41B2-B894-96FC1148ACCF', 'EA4/EA3/EA166.htm'],
+['EEFF7477-A9AC-45E1-821C-F126975BE5D8', 'EA4/EA3/EA167.htm'],
+['8A11E649-CE82-4BF6-8212-7A3790A2819C', 'EA4/EA4/EA168.htm'],
+['7557CE4B-9BE8-456E-871D-D54314D8EA43', 'EA4/EA4/EA170.htm'],
+['CA9D55D3-8CC8-46AD-B576-83419BBC92E4', 'EA4/EA4/EA172.htm'],
+['30612475-6C6F-4086-9A96-9B6C76DCC736', 'EA4/EA4/EA174.htm'],
+['F3E8731B-58BD-4890-9DB5-9713543CD3C3', 'EA4/EA4/EA175.htm'],
+['B268F734-C79F-4A67-B1A8-01674BD0F595', 'EA4/EA4/EA176.htm'],
+['E0CC4E17-E5C4-46E2-ACC1-164BD55E3B18', 'EA4/EA4/EA177.htm'],
+['CCB407F9-C06A-4CC6-A374-3EACC2E03E29', 'EA4/EA4/EA178.htm'],
+['CBAE0133-C8DF-437F-9C62-85E28485ECF6', 'EA4/EA4/EA179.htm'],
+['A3F21931-B2B9-468E-AB61-5B9B0816886D', 'EA4/EA4/EA180.htm'],
+['56EE5B06-975A-4396-9BA1-185527D3D19C', 'EA5/EA181.htm'],
+['55CABA02-812A-4747-90AA-99B35377EC7A', 'EA5/EA183.htm'],
+['2B8E516A-12B0-455A-B178-928B2EABC8CF', 'EA5/EA184.htm'],
+['48A95FA5-DB7A-4491-B5C9-C98355C58630', 'EA5/EA185.htm'],
+['5EA36FC4-92BD-4878-9526-5FD05622D57A', 'EA5/EA186.htm'],
+['F666C7F9-05CF-4EDF-BFFA-EB975DE3DB88', 'EA5/EA187.htm'],
+['41AF6B34-EA60-489C-9A8B-EEC72B0315D6', 'EA5/EA188.htm'],
+['B83C73FC-0303-4033-BCF3-A2A49A33E845', 'EA5/EA189.htm'],
+['D6D4E7DA-A339-405E-9B94-56DFD610D52D', 'EA5/EA1/EA190.htm'],
+['2B8E516A-12B0-455A-B178-928B2EABC8CF', 'EA5/EA1/EA192.htm'],
+['CE193933-A76D-4B8F-91EE-68F7C83D0F87', 'EA5/EA1/EA193.htm'],
+['9B1B6CED-FBC4-4ED9-9EFB-7F00B74FA858', 'EA5/EA2/EA194.htm'],
+['48A95FA5-DB7A-4491-B5C9-C98355C58630', 'EA5/EA2/EA196.htm'],
+['F311ED1A-1392-438F-8356-75E74CABFD80', 'EA5/EA2/EA197.htm'],
+['849807DC-88B2-422D-91F3-6D1E6316252B', 'EA5/EA3/EA198.htm'],
+['F666C7F9-05CF-4EDF-BFFA-EB975DE3DB88', 'EA5/EA3/EA200.htm'],
+['6BC5F549-DE14-4C76-941F-1E6E6184B0CA', 'EA5/EA3/EA201.htm'],
+['60EE9823-9FC4-4AEC-AB7B-155AA41D0F40', 'EA5/EA4/EA202.htm'],
+['41AF6B34-EA60-489C-9A8B-EEC72B0315D6', 'EA5/EA4/EA204.htm'],
+['FE91E38F-8907-451E-B829-F80EEFF80C4C', 'EA5/EA4/EA205.htm'],
+['28CCEDE3-B4F3-45AB-8D1A-460455DA17CE', 'EA5/EA4/EA206.htm'],
+['B9BC368F-D152-4DDA-9618-36422C424873', 'EA5/EA5/EA207.htm'],
+['B83C73FC-0303-4033-BCF3-A2A49A33E845', 'EA5/EA5/EA209.htm'],
+['E8E41F4E-203A-44A3-89FC-688A30BE9AFD', 'EA5/EA5/EA210.htm'],
+]);
+
+		function switchProjectProperties()
+		{
+			if (document.getElementById("proj00").style.display == "none")
+			{
+				document.getElementById("proj00").style.display = "revert";
+				document.getElementById("proj01").style.display = "revert";
+				document.getElementById("proj02").style.display = "revert";
+				document.getElementById("proj03").style.display = "revert";
+				document.getElementById("proj04").style.display = "revert";
+				document.getElementById("proj05").style.display = "revert";
+			}
+			else
+			{
+				document.getElementById("proj00").style.display = "none";
+				document.getElementById("proj01").style.display = "none";
+				document.getElementById("proj02").style.display = "none";
+				document.getElementById("proj03").style.display = "none";
+				document.getElementById("proj04").style.display = "none";
+				document.getElementById("proj05").style.display = "none";
+			}
+		}
+
+		function switchAdvancedProperties()
+		{
+
+			if (document.getElementById("adv00").style.display == "none")
+			{
+				document.getElementById("adv00").style.display = "revert";
+				document.getElementById("adv01").style.display = "revert";
+			}
+			else
+			{
+				document.getElementById("adv00").style.display = "none";
+				document.getElementById("adv01").style.display = "none";
+			}
+		}
+
+		function initPage()
+        {
+			const queryString = window.location.search;
+            const urlParams = new URLSearchParams(queryString);
+            const guidlink = urlParams.get('guid');
+
+            if (guidlink != null)
+            {
+                var link = guidlink.toUpperCase();
+                var pageredir = guid_look.get(link);
+
+                if (pageredir != null)
+				{
+                    window.location.replace("EARoot/" + pageredir);
+                    return;
+                }
+            }
+
+			var divs = document.getElementsByClassName("ObjectDetailsNotes");
+			for (var j = 0; j < divs.length; j++)
+			{
+				var tmpStr = divs[j].innerHTML;
+				tmpStr = tmpStr.replace(/&gt;/g, ">");
+				tmpStr = tmpStr.replace(/&lt;/g, "<");
+
+				tmpStr = tmpStr.replace(/#gt;/g, "&gt;");
+				tmpStr = tmpStr.replace(/#lt;/g, "&lt;");
+
+				divs[j].innerHTML = tmpStr;
+			}
+
+            if (document.getElementById('TableGroup') != null)
+            {
+                toggleItem(document.getElementById('TableGroup').getElementsByTagName('li')[0].id.replace("Title", ""));
+            }
+
+        }
+</script>
+<style>
+
+</style>
+</head>
+<body onload="initPage();">
+<div class="section group" >
+
+		<div class="col span_2_of_2 header_frame">
+			<h1> System Information Model </h1>
+			<img class="header_image" src="images/ea-banner.png" align="right" alt="Header Image" />
+		</div>
+		<div class="col span_2_of_2 breadcrumb_frame">
+			<p></p>
+		</div>
+		
+		<table class="contentmaintable">
+			<!-- <tfoot>
+				<tr>
+					<td>foot1</td>
+					<td>foot2</td>
+				</tr>
+			</tfoot> -->
+			<tbody>
+				<tr>
+					<td class="indexcell">
+						<div class="projectBrowserTitle">Project: </div>
+						<ul>
+<li><img src="images/4.png" alt="Package"/> <a href="./EARoot/EA1/EA20.htm">Data Request Schema for Single Window</a></li>
+<li><img src="images/4.png" alt="Package"/> <a href="./EARoot/EA2/EA33.htm">Data from data sources</a></li>
+<li><img src="images/4.png" alt="Package"/> <a href="./EARoot/EA3/EA67.htm">Analysis of data</a></li>
+<li><img src="images/4.png" alt="Package"/> <a href="./EARoot/EA4/EA106.htm">Data Processing Workflows</a></li>
+<li><img src="images/4.png" alt="Package"/> <a href="./EARoot/EA5/EA183.htm">Transformed Dataset</a></li>
+<li><img src="images/175.png" alt=""/> <a href="./EARoot/EA1.htm">System Information Model</a></li>
+</ul>
+
+					</td>
+					<td class="contentcell">	
+						<div class="welcome_message">
+						<h2>Welcome to your model</h2>
+						<p>To get started navigate through the model via the index on the left</p> 
+						</div>
+						<div class="PageBody">
+	<div class="diagram_image"> 
+<img src="./EARoot/EA2.png" usemap="#EA2" border="0" />
+
+<MAP NAME="EA2">
+<area shape="rect" coords="10,10,419,285" href="./EARoot/EA8.htm" target="_self">
+</MAP>
+ </div>
+	<div class="ObjectTitle">System Information Model : Class diagram</div>
+	<table border="0" cellpadding="0" cellspacing="0" class="ObjectDetails">
+		<tr>
+			<td width="15%" class="ObjectDetailsTopic">Created:</td>
+			<td width="85%" class="ObjectDetailsValue">14.08.2025 11:56:42</td>
+		</tr>
+		<tr>
+			<td width="15%" class="ObjectDetailsTopic">Modified:</td>
+			<td width="85%" class="ObjectDetailsValue">14.08.2025 12:07:31</td>
+		</tr>
+		<tr style="padding-top: 10px;">
+			<td width="15%" class="ObjectDetailsTopic"><button onclick="switchProjectProperties()"><img src="./images//plus03.gif" align="absmiddle" id="proj" /></button>Project:</td>
+			<td width="85%" class="ObjectDetailsValue"></td>			
+		</tr>
+		<tr id="proj00" style="display: none;">
+			<td width="15%" class="ObjectDetailsTopic" style="padding-left: 18px;">Author:</td>
+			<td width="85%" class="ObjectDetailsValue">XOQ</td>
+		</tr>
+		<tr id="proj01" style="display: none;">
+			<td width="15%" class="ObjectDetailsTopic" style="padding-left: 18px;">Version:</td>
+			<td width="85%" class="ObjectDetailsValue">1.0</td>
+		</tr>
+		<tr>
+			<td width="15%" class="ObjectDetailsTopic"><button onclick="switchAdvancedProperties()"><img src="./images//plus03.gif" align="absmiddle" id="adv" /></button>Advanced:</td>
+			<td width="85%" class="ObjectDetailsValue"></td>			
+		</tr>
+		<tr id="adv00" style="display: none;">
+			<td width="15%" class="ObjectDetailsTopic" style="padding-left: 18px;">ID:</td>
+			<td width="85%" class="ObjectDetailsValue">{0932E23E-7F08-4805-BF84-3031086E52E1}</td>
+		</tr>
+	</table>
+	
+</div>
+
+
+					</td>
+				</tr>
+			</tbody>
+		</table>
+		
+
+</div>
+</body>
+</html>
