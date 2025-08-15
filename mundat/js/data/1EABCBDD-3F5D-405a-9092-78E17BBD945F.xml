@@ -1,5 +1,5 @@
-tocTab[tocTab.length] = new Array("0.3.1", "1", "GAT - Absense DB", "EARoot/EA3/EA1/EA75.htm", "4.png", "", "", "{C988E9E2-01EA-47a4-9064-EB025C185EE9}", "Package");
-tocTab[tocTab.length] = new Array("0.3.2", "1", "HR Visma", "EARoot/EA3/EA2/EA80.htm", "4.png", "", "", "{75527F6F-15B1-405d-88AB-74E0C9A2B2D3}", "Package");
-tocTab[tocTab.length] = new Array("0.3.3", "1", "Turnover Visma", "EARoot/EA3/EA3/EA86.htm", "4.png", "", "", "{1E7E019F-DE08-4757-840B-69189F69AA7F}", "Package");
-tocTab[tocTab.length] = new Array("0.3.4", "1", "Work Environment Survey 2022", "EARoot/EA3/EA4/EA92.htm", "4.png", "", "", "{F6D3697E-E894-4b7d-BC08-A962EAB180D3}", "Package");
-tocTab[tocTab.length] = new Array("0.3.5", "1", "Work Environment Survey 2023", "EARoot/EA3/EA5/EA101.htm", "4.png", "", "", "{BF071FD8-2241-4c83-BA34-01ED710CEB61}", "Package");
+tocTab[tocTab.length] = new Array("0.3.1", "1", "GAT - Absense DB", "EARoot/EA3/EA1/EA67.htm", "4.png", "", "", "{C988E9E2-01EA-47a4-9064-EB025C185EE9}", "Package");
+tocTab[tocTab.length] = new Array("0.3.2", "1", "HR Visma", "EARoot/EA3/EA2/EA72.htm", "4.png", "", "", "{75527F6F-15B1-405d-88AB-74E0C9A2B2D3}", "Package");
+tocTab[tocTab.length] = new Array("0.3.3", "1", "Turnover Visma", "EARoot/EA3/EA3/EA78.htm", "4.png", "", "", "{1E7E019F-DE08-4757-840B-69189F69AA7F}", "Package");
+tocTab[tocTab.length] = new Array("0.3.4", "1", "Work Environment Survey 2022", "EARoot/EA3/EA4/EA84.htm", "4.png", "", "", "{F6D3697E-E894-4b7d-BC08-A962EAB180D3}", "Package");
+tocTab[tocTab.length] = new Array("0.3.5", "1", "Work Environment Survey 2023", "EARoot/EA3/EA5/EA93.htm", "4.png", "", "", "{BF071FD8-2241-4c83-BA34-01ED710CEB61}", "Package");

@@ -1,2 +1,2 @@
-tocTab[tocTab.length] = new Array("0.2.2:1", "", "HR Visma", "EARoot/EA2/EA2/EA43.htm", "175.png", "58", "0", "", "Logical diagram0","{CFDFAF49-F32B-43d1-AD57-E455A21B2218}");
-tocTab[tocTab.length] = new Array("0.2.2:2", "", "HR Visma", "EARoot/EA2/EA2/EA47.htm", "5.png", "E397", "0", "", "Class0","{2813136D-EED1-4861-986B-9B01A08842B2}");
+tocTab[tocTab.length] = new Array("0.2.2:1", "", "HR Visma", "EARoot/EA2/EA2/EA35.htm", "175.png", "58", "0", "", "Logical diagram0","{CFDFAF49-F32B-43d1-AD57-E455A21B2218}");
+tocTab[tocTab.length] = new Array("0.2.2:2", "", "HR Visma", "EARoot/EA2/EA2/EA39.htm", "5.png", "E397", "0", "", "Class0","{2813136D-EED1-4861-986B-9B01A08842B2}");

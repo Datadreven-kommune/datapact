@@ -1,3 +1,3 @@
-tocTab[tocTab.length] = new Array("0.2.5:1", "", "Work Environment Survey 2023", "EARoot/EA2/EA5/EA61.htm", "175.png", "64", "0", "", "Logical diagram0","{9A0D74FD-53FA-49c2-860D-57CBC6D701AA}");
-tocTab[tocTab.length] = new Array("0.2.5:2", "", "WSE_2023", "EARoot/EA2/EA5/EA65.htm", "5.png", "E418", "0", "", "Class0","{C37CC67A-0A4E-4aed-AAEF-7453992B092E}");
-tocTab[tocTab.length] = new Array("0.2.5:3", "", "WSE_Response", "EARoot/EA2/EA5/EA66.htm", "5.png", "E419", "0", "", "Class0","{FFF7AD7F-405B-493f-A1F4-79456AAE45F3}");
+tocTab[tocTab.length] = new Array("0.2.5:1", "", "Work Environment Survey 2023", "EARoot/EA2/EA5/EA53.htm", "175.png", "64", "0", "", "Logical diagram0","{9A0D74FD-53FA-49c2-860D-57CBC6D701AA}");
+tocTab[tocTab.length] = new Array("0.2.5:2", "", "WSE_2023", "EARoot/EA2/EA5/EA57.htm", "5.png", "E418", "0", "", "Class0","{C37CC67A-0A4E-4aed-AAEF-7453992B092E}");
+tocTab[tocTab.length] = new Array("0.2.5:3", "", "WSE_Response", "EARoot/EA2/EA5/EA58.htm", "5.png", "E419", "0", "", "Class0","{FFF7AD7F-405B-493f-A1F4-79456AAE45F3}");

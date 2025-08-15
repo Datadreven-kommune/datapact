@@ -1,4 +1,4 @@
-tocTab[tocTab.length] = new Array("0.4.1", "1", "Workflow GAT dataset", "EARoot/EA4/EA1/EA117.htm", "4.png", "", "", "{04B50E30-77EB-4cb5-AFDB-BBBDBE75001A}", "Package");
-tocTab[tocTab.length] = new Array("0.4.2", "1", "Workflow turnover dataset", "EARoot/EA4/EA2/EA144.htm", "4.png", "", "", "{F095B1BB-5FA9-4652-A2CC-0F86C252098A}", "Package");
-tocTab[tocTab.length] = new Array("0.4.3", "1", "Workflow WES 2022 dataset", "EARoot/EA4/EA3/EA156.htm", "4.png", "", "", "{19738220-4FBA-4026-B5A1-E322917BF11B}", "Package");
-tocTab[tocTab.length] = new Array("0.4.4", "1", "Workflow WES 2023 dataset", "EARoot/EA4/EA4/EA174.htm", "4.png", "", "", "{30612475-6C6F-4086-9A96-9B6C76DCC736}", "Package");
+tocTab[tocTab.length] = new Array("0.4.1", "1", "Workflow GAT dataset", "EARoot/EA4/EA1/EA109.htm", "4.png", "", "", "{04B50E30-77EB-4cb5-AFDB-BBBDBE75001A}", "Package");
+tocTab[tocTab.length] = new Array("0.4.2", "1", "Workflow turnover dataset", "EARoot/EA4/EA2/EA136.htm", "4.png", "", "", "{F095B1BB-5FA9-4652-A2CC-0F86C252098A}", "Package");
+tocTab[tocTab.length] = new Array("0.4.3", "1", "Workflow WES 2022 dataset", "EARoot/EA4/EA3/EA148.htm", "4.png", "", "", "{19738220-4FBA-4026-B5A1-E322917BF11B}", "Package");
+tocTab[tocTab.length] = new Array("0.4.4", "1", "Workflow WES 2023 dataset", "EARoot/EA4/EA4/EA166.htm", "4.png", "", "", "{30612475-6C6F-4086-9A96-9B6C76DCC736}", "Package");
