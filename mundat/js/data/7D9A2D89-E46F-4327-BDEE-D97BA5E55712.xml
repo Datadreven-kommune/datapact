@@ -1,0 +1,5 @@
+tocTab[tocTab.length] = new Array("0.5:1", "", "End User", "EARoot/EA5/EA177.htm", "6.png", "E670", "0", "", "Actor0","{D6A50B31-3B9F-4704-8EF0-7BD90B75662D}");
+tocTab[tocTab.length] = new Array("0.5.1", "1", "Workflow GAT - Sequence", "EARoot/EA5/EA1/EA184.htm", "4.png", "", "", "{A2A1E98E-A2F8-4496-B627-2127654777B2}", "Package");
+tocTab[tocTab.length] = new Array("0.5.2", "1", "Workflow turnover - Sequence", "EARoot/EA5/EA2/EA187.htm", "4.png", "", "", "{873E7F76-03B5-49e9-9E4F-9754D03C8F62}", "Package");
+tocTab[tocTab.length] = new Array("0.5.3", "1", "Workflow WES 2022 - Sequence", "EARoot/EA5/EA3/EA190.htm", "4.png", "", "", "{EB6CB1EE-63A7-4e27-A9B6-0C67BBE95150}", "Package");
+tocTab[tocTab.length] = new Array("0.5.4", "1", "Workflow WES 2023 - Sequence", "EARoot/EA5/EA4/EA193.htm", "4.png", "", "", "{67295B4E-752B-474a-B26D-906C83F23AD5}", "Package");

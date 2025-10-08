@@ -1,0 +1,4 @@
+tocTab[tocTab.length] = new Array("0.6.8:1", "", "visma", "EARoot/EA6/EA8/EA249.htm", "175.png", "114", "0", "", "Logical diagram0","{95540E78-F21D-492d-A5B2-0926CDBC502F}");
+tocTab[tocTab.length] = new Array("0.6.8:2", "", "Department", "EARoot/EA6/EA8/EA252.htm", "5.png", "E662", "0", "", "Class0","{ABEBC6D8-0926-4e80-BA12-DDB28EB74A3D}");
+tocTab[tocTab.length] = new Array("0.6.8:3", "", "NightShiftDepartment", "EARoot/EA6/EA8/EA253.htm", "5.png", "E664", "0", "", "Class0","{1C65D34F-B357-4074-8B47-95A7FC017550}");
+tocTab[tocTab.length] = new Array("0.6.8:4", "", "«static» Builder", "EARoot/EA6/EA8/EA254.htm", "5.png", "E663", "E664", "", "Class0","{EFEEC593-247A-40cd-8A6F-754D9358659E}");

@@ -1,2 +1,2 @@
-tocTab[tocTab.length] = new Array("0.5.3:1", "", "Work Environment Survey 2022", "EARoot/EA5/EA3/EA190.htm", "175.png", "80", "0", "", "Logical diagram0","{60EE9823-9FC4-4aec-AB7B-155AA41D0F40}");
-tocTab[tocTab.length] = new Array("0.5.3:2", "", "WorkEnvironmentSurvey2022", "EARoot/EA5/EA3/EA193.htm", "5.png", "E489", "0", "", "Class0","{28CCEDE3-B4F3-45ab-8D1A-460455DA17CE}");
+tocTab[tocTab.length] = new Array("0.7.3:1", "", "Work Environment Survey 2022", "EARoot/EA7/EA3/EA272.htm", "175.png", "80", "0", "", "Logical diagram0","{60EE9823-9FC4-4aec-AB7B-155AA41D0F40}");
+tocTab[tocTab.length] = new Array("0.7.3:2", "", "WorkEnvironmentSurvey2022", "EARoot/EA7/EA3/EA275.htm", "5.png", "E489", "0", "", "Class0","{28CCEDE3-B4F3-45ab-8D1A-460455DA17CE}");

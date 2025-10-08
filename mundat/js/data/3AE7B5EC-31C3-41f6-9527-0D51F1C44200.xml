@@ -1,0 +1,5 @@
+tocTab[tocTab.length] = new Array("0.6.6:1", "", "turnover", "EARoot/EA6/EA6/EA237.htm", "175.png", "112", "0", "", "Logical diagram0","{0E663520-2764-4548-945C-74D9F32E8804}");
+tocTab[tocTab.length] = new Array("0.6.6:2", "", "ExternalTurnoverEntry", "EARoot/EA6/EA6/EA240.htm", "5.png", "E655", "0", "", "Class0","{F5C03571-0E10-4d21-8067-05735212D732}");
+tocTab[tocTab.length] = new Array("0.6.6:3", "", "TotalTurnoverEntry", "EARoot/EA6/EA6/EA241.htm", "5.png", "E657", "0", "", "Class0","{9A594D3F-8C6B-4149-A1E8-7DF36BF35F38}");
+tocTab[tocTab.length] = new Array("0.6.6:4", "", "«static» Builder", "EARoot/EA6/EA6/EA242.htm", "5.png", "E654", "E655", "", "Class0","{87A17C1A-FF38-4b05-AF29-A027B9016E37}");
+tocTab[tocTab.length] = new Array("0.6.6:5", "", "«static» Builder", "EARoot/EA6/EA6/EA243.htm", "5.png", "E656", "E657", "", "Class0","{7C2F6227-9727-4869-A013-947A613F2B50}");

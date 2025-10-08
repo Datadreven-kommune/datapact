@@ -1,0 +1,3 @@
+tocTab[tocTab.length] = new Array("0.6.3:1", "", "gat", "EARoot/EA6/EA3/EA221.htm", "175.png", "109", "0", "", "Logical diagram0","{77A53CA6-477F-4617-BCD6-512B2F28FAF8}");
+tocTab[tocTab.length] = new Array("0.6.3:2", "", "GatEntry", "EARoot/EA6/EA3/EA224.htm", "5.png", "E645", "0", "", "Class0","{8B62B9B4-6F82-4673-A56E-699BBC1A0F5F}");
+tocTab[tocTab.length] = new Array("0.6.3:3", "", "«static» Builder", "EARoot/EA6/EA3/EA225.htm", "5.png", "E644", "E645", "", "Class0","{EA7E6BC4-476B-441f-9AC8-7F48A66A5270}");

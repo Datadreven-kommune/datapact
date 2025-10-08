@@ -1,6 +1,6 @@
-tocTab[tocTab.length] = new Array("0.5:1", "", "Transformed Dataset", "EARoot/EA5/EA173.htm", "175.png", "48", "0", "", "Logical diagram0","{56EE5B06-975A-4396-9BA1-185527D3D19C}");
-tocTab[tocTab.length] = new Array("0.5:2", "", "SickLeaveDataset", "EARoot/EA5/EA178.htm", "5.png", "E392", "0", "", "Class0","{5EA36FC4-92BD-4878-9526-5FD05622D57A}");
-tocTab[tocTab.length] = new Array("0.5.1", "1", "GAT - Absense DB", "EARoot/EA5/EA1/EA184.htm", "4.png", "", "", "{2B8E516A-12B0-455a-B178-928B2EABC8CF}", "Package");
-tocTab[tocTab.length] = new Array("0.5.2", "1", "Turnover Visma", "EARoot/EA5/EA2/EA188.htm", "4.png", "", "", "{F666C7F9-05CF-4edf-BFFA-EB975DE3DB88}", "Package");
-tocTab[tocTab.length] = new Array("0.5.3", "1", "Work Environment Survey 2022", "EARoot/EA5/EA3/EA192.htm", "4.png", "", "", "{41AF6B34-EA60-489c-9A8B-EEC72B0315D6}", "Package");
-tocTab[tocTab.length] = new Array("0.5.4", "1", "Work Environment Survey 2023", "EARoot/EA5/EA4/EA196.htm", "4.png", "", "", "{B83C73FC-0303-4033-BCF3-A2A49A33E845}", "Package");
+tocTab[tocTab.length] = new Array("0.7:1", "", "Transformed Dataset", "EARoot/EA7/EA255.htm", "175.png", "48", "0", "", "Logical diagram0","{56EE5B06-975A-4396-9BA1-185527D3D19C}");
+tocTab[tocTab.length] = new Array("0.7:2", "", "SickLeaveDataset", "EARoot/EA7/EA260.htm", "5.png", "E392", "0", "", "Class0","{5EA36FC4-92BD-4878-9526-5FD05622D57A}");
+tocTab[tocTab.length] = new Array("0.7.1", "1", "GAT - Absense DB", "EARoot/EA7/EA1/EA266.htm", "4.png", "", "", "{2B8E516A-12B0-455a-B178-928B2EABC8CF}", "Package");
+tocTab[tocTab.length] = new Array("0.7.2", "1", "Turnover Visma", "EARoot/EA7/EA2/EA270.htm", "4.png", "", "", "{F666C7F9-05CF-4edf-BFFA-EB975DE3DB88}", "Package");
+tocTab[tocTab.length] = new Array("0.7.3", "1", "Work Environment Survey 2022", "EARoot/EA7/EA3/EA274.htm", "4.png", "", "", "{41AF6B34-EA60-489c-9A8B-EEC72B0315D6}", "Package");
+tocTab[tocTab.length] = new Array("0.7.4", "1", "Work Environment Survey 2023", "EARoot/EA7/EA4/EA278.htm", "4.png", "", "", "{B83C73FC-0303-4033-BCF3-A2A49A33E845}", "Package");

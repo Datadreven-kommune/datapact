@@ -1,2 +1,2 @@
-tocTab[tocTab.length] = new Array("0.5.2:1", "", "Turnover Visma", "EARoot/EA5/EA2/EA186.htm", "175.png", "51", "0", "", "Logical diagram0","{849807DC-88B2-422d-91F3-6D1E6316252B}");
-tocTab[tocTab.length] = new Array("0.5.2:2", "", "Turnover", "EARoot/EA5/EA2/EA189.htm", "5.png", "E390", "0", "", "Class0","{6BC5F549-DE14-4c76-941F-1E6E6184B0CA}");
+tocTab[tocTab.length] = new Array("0.7.2:1", "", "Turnover Visma", "EARoot/EA7/EA2/EA268.htm", "175.png", "51", "0", "", "Logical diagram0","{849807DC-88B2-422d-91F3-6D1E6316252B}");
+tocTab[tocTab.length] = new Array("0.7.2:2", "", "Turnover", "EARoot/EA7/EA2/EA271.htm", "5.png", "E390", "0", "", "Class0","{6BC5F549-DE14-4c76-941F-1E6E6184B0CA}");

@@ -1,2 +1,2 @@
-tocTab[tocTab.length] = new Array("0.2.1:1", "", "GAT - Absense DB", "EARoot/EA2/EA1/EA31.htm", "175.png", "79", "0", "", "Logical diagram0","{52214C6E-87EF-461b-A992-2B3A9E5AE2B7}");
-tocTab[tocTab.length] = new Array("0.2.1:2", "", "GAT - Absense DB", "EARoot/EA2/EA1/EA34.htm", "5.png", "E482", "0", "", "Class0","{68528CB4-DB34-4745-83ED-04EC47603991}");
+tocTab[tocTab.length] = new Array("0.2.1:1", "", "GAT - Absense DB", "EARoot/EA2/EA1/EA34.htm", "175.png", "79", "0", "", "Logical diagram0","{52214C6E-87EF-461b-A992-2B3A9E5AE2B7}");
+tocTab[tocTab.length] = new Array("0.2.1:2", "", "GAT - Absense DB", "EARoot/EA2/EA1/EA37.htm", "5.png", "E482", "0", "", "Class0","{68528CB4-DB34-4745-83ED-04EC47603991}");
